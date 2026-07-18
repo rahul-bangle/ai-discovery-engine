@@ -125,10 +125,10 @@ RETRIEVED CONTEXT:
 # Serve the HTML frontend
 @app.get("/")
 async def serve_ui():
-    return FileResponse("./static/index.html")
+    return FileResponse("static/index.html")
 
 # Serve static files if needed
-app.mount("/static", StaticFiles(directory="./static"), name="static")
+app.mount("/static", StaticFiles(directory="static"), name="static")
 
 if __name__ == "__main__":
     import uvicorn
